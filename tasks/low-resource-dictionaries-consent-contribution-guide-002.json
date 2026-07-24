@@ -1,0 +1,30 @@
+{
+  "id": "low-resource-dictionaries-consent-contribution-guide-002",
+  "title": "Consent-first contribution guide",
+  "project": "low-resource-dictionaries",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "language",
+    "culture",
+    "open-data"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Language data must respect community consent and rights.",
+  "objective": "Write a contribution guide centered on community consent, attribution, and rights for language data.",
+  "acceptanceCriteria": [
+    "Centers community consent and attribution",
+    "Explains rights and how to record consent",
+    "Cites relevant open guidance",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/low-resource-dictionaries-consent-contribution-guide-002.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

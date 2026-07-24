@@ -1,0 +1,29 @@
+{
+  "id": "low-resource-dictionaries-orthography-sourcing-standard-003",
+  "title": "Orthography + sourcing standard",
+  "project": "low-resource-dictionaries",
+  "type": "data",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "language",
+    "culture",
+    "open-data"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Consistent orthography and sourcing keep entries usable.",
+  "objective": "Define orthography conventions and sourcing rules for entries.",
+  "acceptanceCriteria": [
+    "Defines orthography conventions and sourcing rules",
+    "Includes examples",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/low-resource-dictionaries-orthography-sourcing-standard-003.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

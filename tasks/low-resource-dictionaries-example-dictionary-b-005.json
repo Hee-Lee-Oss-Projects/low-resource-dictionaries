@@ -1,0 +1,29 @@
+{
+  "id": "low-resource-dictionaries-example-dictionary-b-005",
+  "title": "Example dictionary: a second under-served language",
+  "project": "low-resource-dictionaries",
+  "type": "data",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "language",
+    "culture",
+    "open-data"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "A second example broadens coverage.",
+  "objective": "Compile a second example dictionary from open/consented sources following the schema.",
+  "acceptanceCriteria": [
+    ">=50 entries following the schema, each with source + consent status",
+    "Only open/consented sources",
+    "CC-BY-4.0 header + attributions"
+  ],
+  "output": "deliverables/low-resource-dictionaries-example-dictionary-b-005.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

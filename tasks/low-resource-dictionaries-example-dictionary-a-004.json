@@ -1,0 +1,29 @@
+{
+  "id": "low-resource-dictionaries-example-dictionary-a-004",
+  "title": "Example dictionary: one under-served language (open/consented sources)",
+  "project": "low-resource-dictionaries",
+  "type": "data",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "language",
+    "culture",
+    "open-data"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "A real example validates the process.",
+  "objective": "Compile an example dictionary for one under-served language from open or consented sources, following the schema.",
+  "acceptanceCriteria": [
+    ">=50 entries following the schema, each with source + consent status",
+    "Only open/consented sources",
+    "CC-BY-4.0 header + attributions"
+  ],
+  "output": "deliverables/low-resource-dictionaries-example-dictionary-a-004.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

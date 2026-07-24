@@ -1,0 +1,29 @@
+{
+  "id": "low-resource-dictionaries-schema-001",
+  "title": "Dictionary schema + provenance",
+  "project": "low-resource-dictionaries",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "language",
+    "culture",
+    "open-data"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Entries need a consistent, source-traceable schema.",
+  "objective": "Define the dictionary entry schema (headword, gloss, part of speech, example, source, consent status).",
+  "acceptanceCriteria": [
+    "Schema covers headword, gloss, example, source, and consent",
+    "Includes a worked entry",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/low-resource-dictionaries-schema-001.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
